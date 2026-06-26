@@ -1,0 +1,38 @@
+{
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 5139,
+    "files": [
+      "static/chunks/139.7a5a8e93a21948c1.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 1646,
+    "files": [
+      "static/chunks/646.62b6bbc192b11b9b.js"
+    ]
+  },
+  "components\\shared\\attendance-map.tsx -> leaflet": {
+    "id": 5027,
+    "files": []
+  },
+  "components\\shared\\attendance-map.tsx -> leaflet/dist/leaflet.css": {
+    "id": 5603,
+    "files": [
+      "static/css/55693049b062c6a3.css",
+      "static/chunks/603.7888018357486e47.js"
+    ]
+  },
+  "components\\shared\\leaflet-map.tsx -> leaflet": {
+    "id": 5027,
+    "files": [
+      "static/chunks/d0deef33-cac6acee3fffe7af.js"
+    ]
+  },
+  "components\\shared\\leaflet-map.tsx -> leaflet/dist/leaflet.css": {
+    "id": 5603,
+    "files": [
+      "static/css/55693049b062c6a3.css",
+      "static/chunks/603.7888018357486e47.js"
+    ]
+  }
+}

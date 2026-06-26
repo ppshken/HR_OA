@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/(auth)/login/page": "/login",
+  "/(dashboard)/announcements/page": "/announcements",
+  "/(dashboard)/audit-logs/page": "/audit-logs",
+  "/(dashboard)/assets/page": "/assets",
+  "/(dashboard)/branches/page": "/branches",
+  "/(dashboard)/notifications/page": "/notifications",
+  "/(dashboard)/departments/page": "/departments",
+  "/(dashboard)/attendance/page": "/attendance",
+  "/(dashboard)/leaves/page": "/leaves",
+  "/(dashboard)/employees/page": "/employees",
+  "/(dashboard)/page": "/",
+  "/(dashboard)/positions/page": "/positions",
+  "/(dashboard)/payroll/page": "/payroll",
+  "/(dashboard)/recruitment/page": "/recruitment",
+  "/(dashboard)/training/page": "/training",
+  "/(dashboard)/reports/page": "/reports",
+  "/(dashboard)/settings/page": "/settings"
+}

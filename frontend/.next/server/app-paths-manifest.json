@@ -1,0 +1,20 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(dashboard)/announcements/page": "app/(dashboard)/announcements/page.js",
+  "/(dashboard)/audit-logs/page": "app/(dashboard)/audit-logs/page.js",
+  "/(dashboard)/assets/page": "app/(dashboard)/assets/page.js",
+  "/(dashboard)/branches/page": "app/(dashboard)/branches/page.js",
+  "/(dashboard)/notifications/page": "app/(dashboard)/notifications/page.js",
+  "/(dashboard)/departments/page": "app/(dashboard)/departments/page.js",
+  "/(dashboard)/attendance/page": "app/(dashboard)/attendance/page.js",
+  "/(dashboard)/leaves/page": "app/(dashboard)/leaves/page.js",
+  "/(dashboard)/employees/page": "app/(dashboard)/employees/page.js",
+  "/(dashboard)/page": "app/(dashboard)/page.js",
+  "/(dashboard)/positions/page": "app/(dashboard)/positions/page.js",
+  "/(dashboard)/payroll/page": "app/(dashboard)/payroll/page.js",
+  "/(dashboard)/recruitment/page": "app/(dashboard)/recruitment/page.js",
+  "/(dashboard)/training/page": "app/(dashboard)/training/page.js",
+  "/(dashboard)/reports/page": "app/(dashboard)/reports/page.js",
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js"
+}
